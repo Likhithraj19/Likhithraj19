@@ -45,9 +45,9 @@
 
 # 📊 GitHub Stats:
 <!--![](https://github-readme-stats.vercel.app/api?username=Likhithraj19&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/> -->
-![GitHub Stats](./profile/stats.svg)<br/>
+![GitHub Stats](https://raw.githubusercontent.com/Likhithraj19/Likhithraj19/refs/heads/main/profile/stats.svg)<br/>
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Likhithraj19&theme=dark&hide_border=false)<br/>
-![Top Languages](./profile/top-langs.svg)
+![Top Languages](https://raw.githubusercontent.com/Likhithraj19/Likhithraj19/refs/heads/main/profile/top-langs.svg)
 
 
 <!--### ✍️ Random Dev Quote
