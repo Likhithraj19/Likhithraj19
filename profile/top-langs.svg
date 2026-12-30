@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="165" viewBox="0 0 340 165" role="img" aria-label="Top Languages by primary language of public non-fork repositories">
-<title>Top Languages by primary language of public non-fork repositories</title><rect x=".5" y=".5" width="339" height="164" rx="5" fill="#151515" stroke="#e4e2e2"/>
-<g font-family="Segoe UI,Ubuntu,Arial,sans-serif" fill="#fff"><text x="25" y="33" font-size="18" font-weight="600">Top Languages</text><text x="25" y="53" fill="#ccc" font-size="12">By primary language · 14 public source repos</text>
-<rect x="25" y="66" width="103.57142857142857" height="8" fill="#f1e05a"/><g transform="translate(30 95)"><circle r="5" fill="#f1e05a"/><text x="12" y="4" font-size="12">JavaScript 35.7%</text></g>
-<rect x="128.57142857142856" y="66" width="82.85714285714286" height="8" fill="#f34b7d"/><g transform="translate(188 95)"><circle r="5" fill="#f34b7d"/><text x="12" y="4" font-size="12">C++ 28.6%</text></g>
-<rect x="211.42857142857142" y="66" width="62.142857142857146" height="8" fill="#3178c6"/><g transform="translate(30 118)"><circle r="5" fill="#3178c6"/><text x="12" y="4" font-size="12">TypeScript 21.4%</text></g>
-<rect x="273.57142857142856" y="66" width="20.714285714285715" height="8" fill="#00add8"/><g transform="translate(188 118)"><circle r="5" fill="#00add8"/><text x="12" y="4" font-size="12">Go 7.1%</text></g>
-<rect x="294.2857142857143" y="66" width="20.714285714285715" height="8" fill="#3572a5"/><g transform="translate(30 141)"><circle r="5" fill="#3572a5"/><text x="12" y="4" font-size="12">Python 7.1%</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="165" viewBox="0 0 340 165" role="img" aria-label="Top Languages by primary language of public and private non-fork repositories">
+<title>Top Languages by primary language of public and private non-fork repositories</title><rect x=".5" y=".5" width="339" height="164" rx="5" fill="#151515" stroke="#e4e2e2"/>
+<g font-family="Segoe UI,Ubuntu,Arial,sans-serif" fill="#fff"><text x="25" y="33" font-size="18" font-weight="600">Top Languages</text><text x="25" y="53" fill="#ccc" font-size="12">By primary language · public + private repos</text>
+<rect x="25.000" y="66" width="119.412" height="8" fill="#f1e05a"/><g transform="translate(30 95)"><circle r="5" fill="#f1e05a"/><text x="12" y="4" font-size="12">JavaScript 41.2%</text></g>
+<rect x="144.412" y="66" width="85.294" height="8" fill="#3178c6"/><g transform="translate(188 95)"><circle r="5" fill="#3178c6"/><text x="12" y="4" font-size="12">TypeScript 29.4%</text></g>
+<rect x="229.706" y="66" width="59.706" height="8" fill="#f34b7d"/><g transform="translate(30 118)"><circle r="5" fill="#f34b7d"/><text x="12" y="4" font-size="12">C++ 20.6%</text></g>
+<rect x="289.412" y="66" width="8.529" height="8" fill="#00add8"/><g transform="translate(188 118)"><circle r="5" fill="#00add8"/><text x="12" y="4" font-size="12">Go 2.9%</text></g>
+<rect x="297.941" y="66" width="8.529" height="8" fill="#3572a5"/><g transform="translate(30 141)"><circle r="5" fill="#3572a5"/><text x="12" y="4" font-size="12">Python 2.9%</text></g>
+<rect x="306.471" y="66" width="8.529" height="8" fill="#dea584"/><g transform="translate(188 141)"><circle r="5" fill="#dea584"/><text x="12" y="4" font-size="12">Rust 2.9%</text></g></g></svg>
