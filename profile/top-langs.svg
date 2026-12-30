@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="165" viewBox="0 0 340 165" role="img" aria-label="Top Languages by primary language of public and private non-fork repositories">
-<title>Top Languages by primary language of public and private non-fork repositories</title><rect x=".5" y=".5" width="339" height="164" rx="5" fill="#151515" stroke="#e4e2e2"/>
-<g font-family="Segoe UI,Ubuntu,Arial,sans-serif" fill="#fff"><text x="25" y="33" font-size="18" font-weight="600">Top Languages</text><text x="25" y="53" fill="#ccc" font-size="12">By primary language · public + private repos</text>
-<rect x="25.000" y="66" width="119.412" height="8" fill="#f1e05a"/><g transform="translate(30 95)"><circle r="5" fill="#f1e05a"/><text x="12" y="4" font-size="12">JavaScript 41.2%</text></g>
-<rect x="144.412" y="66" width="85.294" height="8" fill="#3178c6"/><g transform="translate(188 95)"><circle r="5" fill="#3178c6"/><text x="12" y="4" font-size="12">TypeScript 29.4%</text></g>
-<rect x="229.706" y="66" width="59.706" height="8" fill="#f34b7d"/><g transform="translate(30 118)"><circle r="5" fill="#f34b7d"/><text x="12" y="4" font-size="12">C++ 20.6%</text></g>
-<rect x="289.412" y="66" width="8.529" height="8" fill="#00add8"/><g transform="translate(188 118)"><circle r="5" fill="#00add8"/><text x="12" y="4" font-size="12">Go 2.9%</text></g>
-<rect x="297.941" y="66" width="8.529" height="8" fill="#3572a5"/><g transform="translate(30 141)"><circle r="5" fill="#3572a5"/><text x="12" y="4" font-size="12">Python 2.9%</text></g>
-<rect x="306.471" y="66" width="8.529" height="8" fill="#dea584"/><g transform="translate(188 141)"><circle r="5" fill="#dea584"/><text x="12" y="4" font-size="12">Rust 2.9%</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="165" viewBox="0 0 340 165" role="img" aria-label="Top Languages by current source bytes in public and private repositories pushed to Oct 2 – Dec 30, 2026">
+<title>Top Languages by current source bytes in public and private repositories pushed to Oct 2 – Dec 30, 2026</title><rect x=".5" y=".5" width="339" height="164" rx="5" fill="#151515" stroke="#e4e2e2"/>
+<g font-family="Segoe UI,Ubuntu,Arial,sans-serif" fill="#fff"><text x="25" y="33" font-size="18" font-weight="600">Top Languages</text><text x="25" y="53" fill="#ccc" font-size="12">Source bytes · 90 days · Oct 2 – Dec 30, 2026</text>
+<rect x="25.0000" y="66" width="177.3030" height="8" fill="#3178c6"/><g transform="translate(30 95)"><circle r="5" fill="#3178c6"/><text x="12" y="4" font-size="12">TypeScript 61.14%</text></g>
+<rect x="202.3030" y="66" width="102.3957" height="8" fill="#dea584"/><g transform="translate(188 95)"><circle r="5" fill="#dea584"/><text x="12" y="4" font-size="12">Rust 35.31%</text></g>
+<rect x="304.6987" y="66" width="8.7065" height="8" fill="#f1e05a"/><g transform="translate(30 118)"><circle r="5" fill="#f1e05a"/><text x="12" y="4" font-size="12">JavaScript 3.00%</text></g>
+<rect x="313.4052" y="66" width="0.9102" height="8" fill="#e38c00"/><g transform="translate(188 118)"><circle r="5" fill="#e38c00"/><text x="12" y="4" font-size="12">SQL 0.31%</text></g>
+<rect x="314.3154" y="66" width="0.3261" height="8" fill="#89e051"/><g transform="translate(30 141)"><circle r="5" fill="#89e051"/><text x="12" y="4" font-size="12">Shell 0.11%</text></g>
+<rect x="314.6415" y="66" width="0.3585" height="8" fill="#a9a9b3"/><g transform="translate(188 141)"><circle r="5" fill="#a9a9b3"/><text x="12" y="4" font-size="12">Other 0.12%</text></g></g></svg>
