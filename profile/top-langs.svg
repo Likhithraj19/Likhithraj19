@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="165" viewBox="0 0 340 165" role="img" aria-label="Top Languages by current source bytes in public and private repositories pushed to Oct 2 – Dec 30, 2026">
-<title>Top Languages by current source bytes in public and private repositories pushed to Oct 2 – Dec 30, 2026</title><rect x=".5" y=".5" width="339" height="164" rx="5" fill="#151515" stroke="#e4e2e2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="188" viewBox="0 0 340 188" role="img" aria-label="Top Languages by current source bytes in public and private repositories pushed to Oct 2 – Dec 30, 2026">
+<title>Top Languages by current source bytes in public and private repositories pushed to Oct 2 – Dec 30, 2026</title><rect x=".5" y=".5" width="339" height="187" rx="5" fill="#151515" stroke="#e4e2e2"/>
 <g font-family="Segoe UI,Ubuntu,Arial,sans-serif" fill="#fff"><text x="25" y="33" font-size="18" font-weight="600">Top Languages</text><text x="25" y="53" fill="#ccc" font-size="12">Source bytes · 90 days · Oct 2 – Dec 30, 2026</text>
 <rect x="25.0000" y="66" width="181.7973" height="8" fill="#3178c6"/><g transform="translate(30 95)"><circle r="5" fill="#3178c6"/><text x="12" y="4" font-size="12">TypeScript 62.69%</text></g>
 <rect x="206.7973" y="66" width="106.1258" height="8" fill="#dea584"/><g transform="translate(188 95)"><circle r="5" fill="#dea584"/><text x="12" y="4" font-size="12">Rust 36.60%</text></g>
 <rect x="312.9231" y="66" width="0.9739" height="8" fill="#e38c00"/><g transform="translate(30 118)"><circle r="5" fill="#e38c00"/><text x="12" y="4" font-size="12">SQL 0.34%</text></g>
 <rect x="313.8969" y="66" width="0.3706" height="8" fill="#f1e05a"/><g transform="translate(188 118)"><circle r="5" fill="#f1e05a"/><text x="12" y="4" font-size="12">JavaScript 0.13%</text></g>
 <rect x="314.2675" y="66" width="0.3489" height="8" fill="#89e051"/><g transform="translate(30 141)"><circle r="5" fill="#89e051"/><text x="12" y="4" font-size="12">Shell 0.12%</text></g>
-<rect x="314.6164" y="66" width="0.3836" height="8" fill="#a9a9b3"/><g transform="translate(188 141)"><circle r="5" fill="#a9a9b3"/><text x="12" y="4" font-size="12">Other 0.13%</text></g></g></svg>
+<rect x="314.6164" y="66" width="0.3075" height="8" fill="#a37be7"/><g transform="translate(188 141)"><circle r="5" fill="#a37be7"/><text x="12" y="4" font-size="12">CSS 0.11%</text></g>
+<rect x="314.9239" y="66" width="0.0761" height="8" fill="#f34b7d"/><g transform="translate(30 164)"><circle r="5" fill="#f34b7d"/><text x="12" y="4" font-size="12">C++ 0.03%</text></g></g></svg>
