@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="188" viewBox="0 0 340 188" role="img" aria-label="Top Languages by current source bytes in public and private repositories pushed to Oct 4, 2026 – Jan 1, 2027">
-<title>Top Languages by current source bytes in public and private repositories pushed to Oct 4, 2026 – Jan 1, 2027</title><rect x=".5" y=".5" width="339" height="187" rx="5" fill="#151515" stroke="#e4e2e2"/>
-<g font-family="Segoe UI,Ubuntu,Arial,sans-serif" fill="#fff"><text x="25" y="33" font-size="18" font-weight="600">Top Languages</text><text x="25" y="53" fill="#ccc" font-size="12">Source bytes · 90 days · Oct 4, 2026 – Jan 1, 2027</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="188" viewBox="0 0 340 188" role="img" aria-label="Top Languages by current source bytes in public and private repositories pushed to Oct 5, 2026 – Jan 2, 2027">
+<title>Top Languages by current source bytes in public and private repositories pushed to Oct 5, 2026 – Jan 2, 2027</title><rect x=".5" y=".5" width="339" height="187" rx="5" fill="#151515" stroke="#e4e2e2"/>
+<g font-family="Segoe UI,Ubuntu,Arial,sans-serif" fill="#fff"><text x="25" y="33" font-size="18" font-weight="600">Top Languages</text><text x="25" y="53" fill="#ccc" font-size="12">Source bytes · 90 days · Oct 5, 2026 – Jan 2, 2027</text>
 <rect x="25.0000" y="66" width="185.2826" height="8" fill="#3178c6"/><g transform="translate(30 95)"><circle r="5" fill="#3178c6"/><text x="12" y="4" font-size="12">TypeScript 63.89%</text></g>
 <rect x="210.2826" y="66" width="102.3847" height="8" fill="#dea584"/><g transform="translate(188 95)"><circle r="5" fill="#dea584"/><text x="12" y="4" font-size="12">Rust 35.31%</text></g>
 <rect x="312.6672" y="66" width="1.1599" height="8" fill="#e38c00"/><g transform="translate(30 118)"><circle r="5" fill="#e38c00"/><text x="12" y="4" font-size="12">SQL 0.40%</text></g>
